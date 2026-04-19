@@ -1,0 +1,887 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260419151654OLW7VH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260419151654E4IHBD</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>CONCRECIÓN CURRICULAR DE LA SITUACIÓN DE APRENDIZAJE</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Redes de palabras</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marta Rodríguez Díaz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776549052811</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>020dab87-bab8-4e7c-b231-e06332e557f5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>0. REDES DE PALABRAS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>0. REDES DE PALABRAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>0. REDES DE PALABRAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>020dab87-bab8-4e7c-b231-e06332e557f5</odePageId>
+      <odeBlockId>block-1776549276805-sn4tmxv4v</odeBlockId>
+      <blockName>Descripción de la Situación de Aprendizaje</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>020dab87-bab8-4e7c-b231-e06332e557f5</odePageId>
+          <odeBlockId>block-1776549276805-sn4tmxv4v</odeBlockId>
+          <odeIdeviceId>idevice-1776549276802-5afzjwf8y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4><strong> 0.1 Etapa educativa, nivel y áreas implicados.</strong></h4>
+<p>Se trata de una situación de aprendizaje dirigida a alumnado de <strong>segundo curso de Educación Secundaria</strong> para el área de <strong>Lengua Castellana y literatura.</strong></p>
+<h4><strong>0.2 Agrupamientos y organización espacial.</strong></h4>
+<p>Se utilizan varios tipos de agrupamientos.</p>
+<p>Las lecturas de la teoría y ciertas actividades se harán de forma individual.</p>
+<p>Se hará una puesta en común de los distintos aspectos a tratar.</p>
+<p>La elaboración de los productos intermedio y  final se harán en pequeño grupo utilizando técnicas cooperativas.</p>
+<p>La exposición del producto final se hará ante el gran grupo.</p>
+<h4><strong>0.3 Temporalización.</strong></h4>
+<p>Se realizará durante cinco o seis sesiones entre abril y mayo.</p>
+<p><strong>SESIÓN 1:</strong> Formación de grupos, que deberán ser heterogéneos y de 3 o 4 personas. A cada uno de ellos se le asignará la información a obtener y las pautas de la parte creativa. Además se abordará un recordatorio básico del uso de Genially.</p>
+<p><strong>SESIÓN 2: </strong>Se terminará la explicación sobre Genially, se presentará la rúbrica de evaluación y el alumnado irá editando distintas partes de las presentaciones interactivas.</p>
+<p><strong>SESIÓN 3:</strong> El profesor o profesora acompañará durante la elaboración para resolver dudas y verificará que los grupos de alumnos y alumnas terminen las presentaciones.</p>
+<p><strong>SESIÓN 4:</strong> Se presentará el uso de la herramienta generativa de vídeos sobre inteligencia inteligencia artificial, el alumnado comenzará la elaboración de los vídeos.</p>
+<p><strong>SESIÓN 5:</strong> En la quinta sesión los alumnos elaborarán los vídeos mediante dicha herramienta. Todos los materiales elaborados cooperativamente se entregarán vía TEAMS para su posterior exposición en el aula. Cada miembro del equipo habrá de adjuntar individualmente la tarea colectiva como forma de evitar problemas de última hora por ausencia de alguno de los miembros del equipo y como visualización de que la labor colectiva no exime de la responsabilidad personal en lo grupal.</p>
+<p><strong>SESIÓN 6: </strong> Se expondrán las presentaciones y vídeos.</p>
+<h4><strong>0.4 Productos intermedios y finales.</strong></h4>
+<p>Como producto intermedio el alumnado deberá realizar una infografía interactiva que explique las relaciones semánticas entre las palabras.</p>
+<p>Como producto final, alumnas y alumnos elaborarán un vídeo explicativo mediante una herramienta de inteligencia artificial que refleje lo investigado y reflexionado.</p>
+<h4><strong>0.5 Recursos y herramientas tecnológicas necesarias.</strong></h4>
+<p>Para ello utilizaremos el libro de texto, emplearemos los carritos de tablets del centro y complementaremos el trabajo en el aula con la utilización ocasional en el hogar de las siguientes aplicaciones web:</p>
+<ul>
+<li>Para el producto intermedio: Genially</li>
+<li>Para el producto final: Invideo AI.</li>
+</ul>
+<p><br /></p>
+<p style="text-align: right;">Obra publicada en abierto con licencia <img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="111" height="39" alt="Obra publicada en abierto" />    https://creativecommons.org/licenses/by-sa/4.0/</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776549276802-5afzjwf8y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4><strong> 0.1 Etapa educativa, nivel y áreas implicados.</strong></h4>\n<p>Se trata de una situación de aprendizaje dirigida a alumnado de <strong>segundo curso de Educación Secundaria</strong> para el área de <strong>Lengua Castellana y literatura.</strong></p>\n<h4><strong>0.2 Agrupamientos y organización espacial.</strong></h4>\n<p>Se utilizan varios tipos de agrupamientos.</p>\n<p>Las lecturas de la teoría y ciertas actividades se harán de forma individual.</p>\n<p>Se hará una puesta en común de los distintos aspectos a tratar.</p>\n<p>La elaboración de los productos intermedio y  final se harán en pequeño grupo utilizando técnicas cooperativas.</p>\n<p>La exposición del producto final se hará ante el gran grupo.</p>\n<h4><strong>0.3 Temporalización.</strong></h4>\n<p>Se realizará durante cinco o seis sesiones entre abril y mayo.</p>\n<p><strong>SESIÓN 1:</strong> Formación de grupos, que deberán ser heterogéneos y de 3 o 4 personas. A cada uno de ellos se le asignará la información a obtener y las pautas de la parte creativa. Además se abordará un recordatorio básico del uso de Genially.</p>\n<p><strong>SESIÓN 2: </strong>Se terminará la explicación sobre Genially, se presentará la rúbrica de evaluación y el alumnado irá editando distintas partes de las presentaciones interactivas.</p>\n<p><strong>SESIÓN 3:</strong> El profesor o profesora acompañará durante la elaboración para resolver dudas y verificará que los grupos de alumnos y alumnas terminen las presentaciones.</p>\n<p><strong>SESIÓN 4:</strong> Se presentará el uso de la herramienta generativa de vídeos sobre inteligencia inteligencia artificial, el alumnado comenzará la elaboración de los vídeos.</p>\n<p><strong>SESIÓN 5:</strong> En la quinta sesión los alumnos elaborarán los vídeos mediante dicha herramienta. Todos los materiales elaborados cooperativamente se entregarán vía TEAMS para su posterior exposición en el aula. Cada miembro del equipo habrá de adjuntar individualmente la tarea colectiva como forma de evitar problemas de última hora por ausencia de alguno de los miembros del equipo y como visualización de que la labor colectiva no exime de la responsabilidad personal en lo grupal.</p>\n<p><strong>SESIÓN 6: </strong> Se expondrán las presentaciones y vídeos.</p>\n<h4><strong>0.4 Productos intermedios y finales.</strong></h4>\n<p>Como producto intermedio el alumnado deberá realizar una infografía interactiva que explique las relaciones semánticas entre las palabras.</p>\n<p>Como producto final, alumnas y alumnos elaborarán un vídeo explicativo mediante una herramienta de inteligencia artificial que refleje lo investigado y reflexionado.</p>\n<h4><strong>0.5 Recursos y herramientas tecnológicas necesarias.</strong></h4>\n<p>Para ello utilizaremos el libro de texto, emplearemos los carritos de tablets del centro y complementaremos el trabajo en el aula con la utilización ocasional en el hogar de las siguientes aplicaciones web:</p>\n<ul>\n<li>Para el producto intermedio: Genially</li>\n<li>Para el producto final: Invideo AI.</li>\n</ul>\n<p><br /></p>\n<p style=\"text-align: right;\">Obra publicada en abierto con licencia <img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"111\" height=\"39\" alt=\"Obra publicada en abierto\" />    https://creativecommons.org/licenses/by-sa/4.0/</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776550169803-749w3kumh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. INTENCIÓN EDUCATIVA</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. INTENCIÓN EDUCATIVA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776550169803-749w3kumh</odePageId>
+      <odeBlockId>block-1776550172860-0ccdf0yyp</odeBlockId>
+      <blockName>1. Intención educativa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776550169803-749w3kumh</odePageId>
+          <odeBlockId>block-1776550172860-0ccdf0yyp</odeBlockId>
+          <odeIdeviceId>idevice-1776550172857-ehw87ifk3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4><strong>1.1 Justificación de su desarrollo y el impacto esperado.</strong></h4>
+<p>La enseñanza del funcionamiento de las relaciones semánticas entre las palabras es <strong>esencial para</strong> que el alumnado de segundo de la ESO comprenda la abundancia léxica de cualquier idioma y entienda la importancia de usar palabras con precisión y emplear en sus textos un vocabulario rico y que vaya evolucionando progresivamente hacia una mayor riqueza gramatical y lingüística.</p>
+<p>La enseñanza de estos saberes se justifica plenamente puesto que se relacionan de forma estrecha con los siguientes <strong>objetivos de etapa</strong> de la Educación Secundaria:</p>
+<p>e) Desarrollar destrezas básicas en la utilización de las fuentes de información para, con sentido crítico, adquirir nuevos conocimientos. Desarrollar las competencias tecnológicas básicas y avanzar en una reflexión ética sobre su funcionamiento y utilización.</p>
+<p>h) Comprender y expresar con corrección, oralmente y por escrito, en la lengua castellana textos y mensajes complejos, e iniciarse en el conocimiento, la lectura y el estudio de la literatura.</p>
+<p>j) Conocer, valorar y respetar los aspectos básicos de la cultura y la historia propias y de las demás personas, así como el patrimonio artístico y cultural.</p>
+<p>Además también guarda estrecha relación con las siguientes c<strong>ompetencias específicas del área de Lengua Castellana y Literatura</strong>:</p>
+<p>COMPETENCIA ESPECÍFICA 2. Comprender e interpretar textos orales y multimodales </p>
+<p>recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio.</p>
+<p>COMPETENCIA ESPECÍFICA 4. Comprender, interpretar y valorar textos escritos, con sentido crítico y diferentes propósitos de lectura, reconociendo el sentido global y las ideas principales y secundarias, identificando la intención del emisor, reflexionando sobre el contenido y la forma y evaluando su calidad y fiabilidad, para dar respuesta a necesidades e intereses comunicativos diversos y para construir conocimiento.</p>
+<p>COMPETENCIA ESPECÍFICA 5. Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas.</p>
+<p> </p>
+<h4>1.2 Relación de la SdA con los ODS y retos del siglo XXI:</h4>
+<p>Esta SdA se relaciona con el <strong>ODS 4. Educación de Calidad</strong>: Garantizar una educación inclusiva, equitativa y de calidad y promover oportunidades de aprendizaje durante toda la vida para todos.</p>
+<p>La situación de aprendizaje busca <strong>promover la reflexión</strong>, por parte del alumnado, <strong>sobre la utilidad de la información disponible en Internet,</strong> así como evidenciar la importancia del conocimiento individual a la hora de seleccionar la información y tomar decisiones para crear los bancos de recursos del alumnado para el estudio y para el desarrollo de sus destrezas comunicativas.</p>
+<p>Para abordar la idea de la construcción de la información, se parte de una situación inicial que muestra varios tipos de relaciones semánticas que se han encontrado en Internet. Este planteamiento inicial busca dar sentido al estudio del léxico, habilita al alumnado para pensar de forma crítica acerca de la información que localiza en Internet y le permite ampliar sus recursos comunicativos no solo con vocabulario sino también interrelacionando significados. </p>
+<p>La situación de aprendizaje se relaciona con los <strong>saberes y competencias</strong> que componen la unidad:</p>
+<ul>
+<li>La identificación de las principales relaciones semánticas.</li>
+<li>La exploración de las diferencias textuales en función de la elección de terminología y las infinitas combinaciones de las palabras en los textos.</li>
+<li>El desarrollo de estrategias sencillas para pensar de forma crítica acerca de la información que recibimos.</li>
+</ul>
+<p>Y pretende, al final de la unidad, provocar una reflexión  que les permita desarrollar estrategias para pensar de forma crítica. Es por ello que, por último, se pide al alumnado que prepare un discurso en formato Diario de Aprendizaje sobre las ventajas de haber empleado para sus evidencias recursos digitales e Internet.</p>
+<h4>1.3 Producto final de la SdA.</h4>
+<p>Los productos finales serán vídeos generados por una herramienta de inteligencia artificial que reflejen los distintos aspectos de la unidad de programación, referida al funcionamiento de las diferentes relaciones semánticas y la riqueza que ello aporta a la lengua castellana y su literatura. </p>
+<p></p>
+<p>Obra publicada en abierto con licencia     <img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="102" height="36" alt="Obra publicada en abierto" />  https://creativecommons.org/licenses/by-sa/4.0/</p>
+<table border="1" style="width: 100%; background-color: #ced4d9;">
+<tbody>
+<tr>
+<td style="width: 99.8663%; text-align: right;"><a href="https://creativecommons.org/licenses/by-sa/4.0/" title="">Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776550172857-ehw87ifk3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4><strong>1.1 Justificación de su desarrollo y el impacto esperado.</strong></h4>\n<p>La enseñanza del funcionamiento de las relaciones semánticas entre las palabras es <strong>esencial para</strong> que el alumnado de segundo de la ESO comprenda la abundancia léxica de cualquier idioma y entienda la importancia de usar palabras con precisión y emplear en sus textos un vocabulario rico y que vaya evolucionando progresivamente hacia una mayor riqueza gramatical y lingüística.</p>\n<p>La enseñanza de estos saberes se justifica plenamente puesto que se relacionan de forma estrecha con los siguientes <strong>objetivos de etapa</strong> de la Educación Secundaria:</p>\n<p>e) Desarrollar destrezas básicas en la utilización de las fuentes de información para, con sentido crítico, adquirir nuevos conocimientos. Desarrollar las competencias tecnológicas básicas y avanzar en una reflexión ética sobre su funcionamiento y utilización.</p>\n<p>h) Comprender y expresar con corrección, oralmente y por escrito, en la lengua castellana textos y mensajes complejos, e iniciarse en el conocimiento, la lectura y el estudio de la literatura.</p>\n<p>j) Conocer, valorar y respetar los aspectos básicos de la cultura y la historia propias y de las demás personas, así como el patrimonio artístico y cultural.</p>\n<p>Además también guarda estrecha relación con las siguientes c<strong>ompetencias específicas del área de Lengua Castellana y Literatura</strong>:</p>\n<p>COMPETENCIA ESPECÍFICA 2. Comprender e interpretar textos orales y multimodales </p>\n<p>recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio.</p>\n<p>COMPETENCIA ESPECÍFICA 4. Comprender, interpretar y valorar textos escritos, con sentido crítico y diferentes propósitos de lectura, reconociendo el sentido global y las ideas principales y secundarias, identificando la intención del emisor, reflexionando sobre el contenido y la forma y evaluando su calidad y fiabilidad, para dar respuesta a necesidades e intereses comunicativos diversos y para construir conocimiento.</p>\n<p>COMPETENCIA ESPECÍFICA 5. Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas.</p>\n<p> </p>\n<h4>1.2 Relación de la SdA con los ODS y retos del siglo XXI:</h4>\n<p>Esta SdA se relaciona con el <strong>ODS 4. Educación de Calidad</strong>: Garantizar una educación inclusiva, equitativa y de calidad y promover oportunidades de aprendizaje durante toda la vida para todos.</p>\n<p>La situación de aprendizaje busca <strong>promover la reflexión</strong>, por parte del alumnado, <strong>sobre la utilidad de la información disponible en Internet,</strong> así como evidenciar la importancia del conocimiento individual a la hora de seleccionar la información y tomar decisiones para crear los bancos de recursos del alumnado para el estudio y para el desarrollo de sus destrezas comunicativas.</p>\n<p>Para abordar la idea de la construcción de la información, se parte de una situación inicial que muestra varios tipos de relaciones semánticas que se han encontrado en Internet. Este planteamiento inicial busca dar sentido al estudio del léxico, habilita al alumnado para pensar de forma crítica acerca de la información que localiza en Internet y le permite ampliar sus recursos comunicativos no solo con vocabulario sino también interrelacionando significados. </p>\n<p>La situación de aprendizaje se relaciona con los <strong>saberes y competencias</strong> que componen la unidad:</p>\n<ul>\n<li>La identificación de las principales relaciones semánticas.</li>\n<li>La exploración de las diferencias textuales en función de la elección de terminología y las infinitas combinaciones de las palabras en los textos.</li>\n<li>El desarrollo de estrategias sencillas para pensar de forma crítica acerca de la información que recibimos.</li>\n</ul>\n<p>Y pretende, al final de la unidad, provocar una reflexión  que les permita desarrollar estrategias para pensar de forma crítica. Es por ello que, por último, se pide al alumnado que prepare un discurso en formato Diario de Aprendizaje sobre las ventajas de haber empleado para sus evidencias recursos digitales e Internet.</p>\n<h4>1.3 Producto final de la SdA.</h4>\n<p>Los productos finales serán vídeos generados por una herramienta de inteligencia artificial que reflejen los distintos aspectos de la unidad de programación, referida al funcionamiento de las diferentes relaciones semánticas y la riqueza que ello aporta a la lengua castellana y su literatura. </p>\n<p></p>\n<p>Obra publicada en abierto con licencia     <img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"102\" height=\"36\" alt=\"Obra publicada en abierto\" />  https://creativecommons.org/licenses/by-sa/4.0/</p>\n<table border=\"1\" style=\"width: 100%; background-color: #ced4d9;\">\n<tbody>\n<tr>\n<td style=\"width: 99.8663%; text-align: right;\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\">Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776551287050-ws8cpz7yv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ELEMENTOS CURRICULARES</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ELEMENTOS CURRICULARES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776551287050-ws8cpz7yv</odePageId>
+      <odeBlockId>block-1776551289782-syu7uol90</odeBlockId>
+      <blockName>2. Elementos curriculares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776551287050-ws8cpz7yv</odePageId>
+          <odeBlockId>block-1776551289782-syu7uol90</odeBlockId>
+          <odeIdeviceId>idevice-1776551289777-qp4u2gr5n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4>2.1 Saberes básicos.</h4>
+<p>Nuestra situación de aprendizaje se justifica por los siguientes saberes básicos:</p>
+<p><strong>Bloque B. Comunicación</strong> – Estrategias de producción, comprensión y análisis crítico de textos orales, escritos y multimodales de diferentes ámbitos:  con atención al contexto (componentes del hecho comunicativo) y a los procesos de interacción, comprensión y producción orales y escritos.<br /><strong>Bloque B. Comunicación</strong> – Estrategias de producción, comprensión y análisis crítico de textos orales, escritos y multimodales de diferentes ámbitos: con atención a la alfabetización mediática e informacional.<br /><strong>Bloque D. Reflexión sobre la lengua</strong> – Elaboración de conclusiones propias sobre el funcionamiento del sistema lingüístico con un lenguaje específico a partir de la observación, comparación y clasificación de unidades comunicativas y del contraste entre lenguas en torno a la aproximación a la lengua como sistema y a sus unidades básicas teniendo en cuenta los diferentes niveles (en concreto, la organización en el discurso de las conexiones entre los significados) y la reflexión sobre las relaciones semánticas entre palabras y sus valores denotativos y connotativos en función del contexto y el propósito comunicativo.</p>
+<h4><br />2.2 Competencias específicas, criterios de evaluación y competencias clave relacionadas con los descriptores operativos. </h4>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td colspan="2" style="width: 100%; background-color: #b96ad9; border-style: solid;"><strong>Competencia específica</strong></td>
+</tr>
+<tr>
+<td colspan="2" style="width: 100%; border-style: solid;"><strong>2. <em>Comprender e interpretar textos orales y multimodales recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio.</em></strong><br /></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; background-color: #eccafa; border-style: solid;"><strong>Criterios de evaluación</strong><br /></td>
+<td style="width: 76.7049%; background-color: #eccafa; border-style: solid;"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; border-style: solid; text-align: left;"><strong>2.1.</strong> <em>Comprender el sentido global, la estructura, la información más relevante en función de las necesidades comunicativas y la intención del emisor en textos orales y multimodales sencillos de diferentes ámbitos, analizando la interacción entre los diferentes códigos.</em></td>
+<td style="width: 76.7049%; border-style: solid; text-align: left;"><strong>CCL2: </strong>Comprende, interpreta y valora textos orales, escritos y multimodales de cierta complejidad, reconociendo el sentido global, las ideas principales y secundarias, así como la intención del emisor. Participa de manera activa en intercambios comunicativos con actitud cooperativa y respetuosa.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona, organiza y utiliza información digital de manera crítica, evaluando su fiabilidad y relevancia. Integra esta información en sus propios procesos de aprendizaje y la comunica adecuadamente mediante herramientas digitales.<br /><strong>CPSAA4:</strong> Muestra iniciativa en el aprendizaje, establece objetivos, planifica tareas y persevera ante las dificultades. Reflexiona sobre sus propios procesos de aprendizaje para mejorarlos y desarrolla estrategias de autorregulación.<br /> </td>
+</tr>
+</tbody>
+</table>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td colspan="2" style="width: 100%; background-color: #b96ad9; border-style: solid;"><strong>Competencia específica</strong></td>
+</tr>
+<tr>
+<td colspan="2" style="width: 100%; border-style: solid;"><strong>4. <em>Comprender, interpretar y valorar textos escritos, con sentido crítico y diferentes propósitos de lectura, reconociendo el sentido global y las ideas principales y secundarias, identificando la intención del emisor, reflexionando sobre el contenido y la forma y evaluando su calidad y fiabilidad, para dar respuesta a necesidades e intereses comunicativos diversos y para construir conocimiento.</em></strong><br /></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; background-color: #eccafa; border-style: solid;"><strong>Criterios de evaluación</strong><br /></td>
+<td style="width: 76.7049%; background-color: #eccafa; border-style: solid;"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; border-style: solid; text-align: left;"><strong>4.1.</strong> <em>Comprender e interpretar el sentido global, la estructura, la información más relevante y la intención del emisor de textos escritos y multimodales sencillos de diferentes ámbitos que respondan a diferentes propósitos de lectura, realizando las inferencias necesarias.</em></td>
+<td style="width: 76.7049%; border-style: solid; text-align: left;"><strong>CCL2: </strong>Comprende, interpreta y valora textos orales, escritos y multimodales de cierta complejidad, reconociendo el sentido global, las ideas principales y secundarias, así como la intención del emisor. Participa de manera activa en intercambios comunicativos con actitud cooperativa y respetuosa.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona, organiza y utiliza información digital de manera crítica, evaluando su fiabilidad y relevancia. Integra esta información en sus propios procesos de aprendizaje y la comunica adecuadamente mediante herramientas digitales.<br /><strong>CPSAA4:</strong> Muestra iniciativa en el aprendizaje, establece objetivos, planifica tareas y persevera ante las dificultades. Reflexiona sobre sus propios procesos de aprendizaje para mejorarlos y desarrolla estrategias de autorregulación.<br /> </td>
+</tr>
+</tbody>
+</table>
+<table border="1" style="width: 100%;">
+<tbody>
+<tr>
+<td colspan="2" style="width: 100%; background-color: #b96ad9; border-style: solid;"><strong>Competencia específica</strong></td>
+</tr>
+<tr>
+<td colspan="2" style="width: 100%; border-style: solid;"><strong>5. <em>Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas.</em></strong><br /></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; background-color: #eccafa; border-style: solid;"><strong>Criterios de evaluación</strong><br /></td>
+<td style="width: 76.7049%; background-color: #eccafa; border-style: solid;"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>
+</tr>
+<tr>
+<td style="width: 23.2951%; border-style: solid; text-align: left;">
+<p><strong>5.1.</strong> <em>Planificar la redacción de textos escritos y multimodales sencillos, atendiendo  </em><em>a la situación comunicativa, a la persona destinataria, al propósito y al canal; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado.</em></p>
+</td>
+<td style="width: 76.7049%; border-style: solid; text-align: left;"><strong>CCL1: </strong>Se expresa de forma oral, escrita y multimodal con coherencia, corrección y adecuación a diferentes contextos, participando en interacciones comunicativas con actitud cooperativa y respetuosa.<strong><br />CCL3: </strong>Localiza, selecciona y contrasta información procedente de diferentes fuentes, evaluando su fiabilidad y pertinencia, e integrándola de manera crítica y respetando las normas de uso.<strong><br />CCL5: </strong>Utiliza el lenguaje como herramienta para la convivencia democrática, la resolución pacífica de conflictos y el respeto a la diversidad, evitando prejuicios y estereotipos.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona y evalúa información digital de forma crítica, organizándola e integrándola en sus propios aprendizajes.<br /><strong>CD3:</strong> Crea contenidos digitales de forma individual o colaborativa, respetando la propiedad intelectual y utilizando herramientas digitales de manera responsable.<br /><strong>CPSAA5: </strong>Participa en actividades grupales de manera activa y responsable, mostrando habilidades sociales, empatía y capacidad para resolver conflictos de forma constructiva.<br /> </td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: right;"><br />Obra publicada en abierto con <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="">Licencia Creative Commons. <img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="82" height="29" alt="Obra publicada en abierto" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776551289777-qp4u2gr5n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4>2.1 Saberes básicos.</h4>\n<p>Nuestra situación de aprendizaje se justifica por los siguientes saberes básicos:</p>\n<p><strong>Bloque B. Comunicación</strong> – Estrategias de producción, comprensión y análisis crítico de textos orales, escritos y multimodales de diferentes ámbitos:  con atención al contexto (componentes del hecho comunicativo) y a los procesos de interacción, comprensión y producción orales y escritos.<br /><strong>Bloque B. Comunicación</strong> – Estrategias de producción, comprensión y análisis crítico de textos orales, escritos y multimodales de diferentes ámbitos: con atención a la alfabetización mediática e informacional.<br /><strong>Bloque D. Reflexión sobre la lengua</strong> – Elaboración de conclusiones propias sobre el funcionamiento del sistema lingüístico con un lenguaje específico a partir de la observación, comparación y clasificación de unidades comunicativas y del contraste entre lenguas en torno a la aproximación a la lengua como sistema y a sus unidades básicas teniendo en cuenta los diferentes niveles (en concreto, la organización en el discurso de las conexiones entre los significados) y la reflexión sobre las relaciones semánticas entre palabras y sus valores denotativos y connotativos en función del contexto y el propósito comunicativo.</p>\n<h4><br />2.2 Competencias específicas, criterios de evaluación y competencias clave relacionadas con los descriptores operativos. </h4>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; background-color: #b96ad9; border-style: solid;\"><strong>Competencia específica</strong></td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; border-style: solid;\"><strong>2. <em>Comprender e interpretar textos orales y multimodales recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio.</em></strong><br /></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; background-color: #eccafa; border-style: solid;\"><strong>Criterios de evaluación</strong><br /></td>\n<td style=\"width: 76.7049%; background-color: #eccafa; border-style: solid;\"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; border-style: solid; text-align: left;\"><strong>2.1.</strong> <em>Comprender el sentido global, la estructura, la información más relevante en función de las necesidades comunicativas y la intención del emisor en textos orales y multimodales sencillos de diferentes ámbitos, analizando la interacción entre los diferentes códigos.</em></td>\n<td style=\"width: 76.7049%; border-style: solid; text-align: left;\"><strong>CCL2: </strong>Comprende, interpreta y valora textos orales, escritos y multimodales de cierta complejidad, reconociendo el sentido global, las ideas principales y secundarias, así como la intención del emisor. Participa de manera activa en intercambios comunicativos con actitud cooperativa y respetuosa.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona, organiza y utiliza información digital de manera crítica, evaluando su fiabilidad y relevancia. Integra esta información en sus propios procesos de aprendizaje y la comunica adecuadamente mediante herramientas digitales.<br /><strong>CPSAA4:</strong> Muestra iniciativa en el aprendizaje, establece objetivos, planifica tareas y persevera ante las dificultades. Reflexiona sobre sus propios procesos de aprendizaje para mejorarlos y desarrolla estrategias de autorregulación.<br /> </td>\n</tr>\n</tbody>\n</table>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; background-color: #b96ad9; border-style: solid;\"><strong>Competencia específica</strong></td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; border-style: solid;\"><strong>4. <em>Comprender, interpretar y valorar textos escritos, con sentido crítico y diferentes propósitos de lectura, reconociendo el sentido global y las ideas principales y secundarias, identificando la intención del emisor, reflexionando sobre el contenido y la forma y evaluando su calidad y fiabilidad, para dar respuesta a necesidades e intereses comunicativos diversos y para construir conocimiento.</em></strong><br /></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; background-color: #eccafa; border-style: solid;\"><strong>Criterios de evaluación</strong><br /></td>\n<td style=\"width: 76.7049%; background-color: #eccafa; border-style: solid;\"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; border-style: solid; text-align: left;\"><strong>4.1.</strong> <em>Comprender e interpretar el sentido global, la estructura, la información más relevante y la intención del emisor de textos escritos y multimodales sencillos de diferentes ámbitos que respondan a diferentes propósitos de lectura, realizando las inferencias necesarias.</em></td>\n<td style=\"width: 76.7049%; border-style: solid; text-align: left;\"><strong>CCL2: </strong>Comprende, interpreta y valora textos orales, escritos y multimodales de cierta complejidad, reconociendo el sentido global, las ideas principales y secundarias, así como la intención del emisor. Participa de manera activa en intercambios comunicativos con actitud cooperativa y respetuosa.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona, organiza y utiliza información digital de manera crítica, evaluando su fiabilidad y relevancia. Integra esta información en sus propios procesos de aprendizaje y la comunica adecuadamente mediante herramientas digitales.<br /><strong>CPSAA4:</strong> Muestra iniciativa en el aprendizaje, establece objetivos, planifica tareas y persevera ante las dificultades. Reflexiona sobre sus propios procesos de aprendizaje para mejorarlos y desarrolla estrategias de autorregulación.<br /> </td>\n</tr>\n</tbody>\n</table>\n<table border=\"1\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; background-color: #b96ad9; border-style: solid;\"><strong>Competencia específica</strong></td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"width: 100%; border-style: solid;\"><strong>5. <em>Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas.</em></strong><br /></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; background-color: #eccafa; border-style: solid;\"><strong>Criterios de evaluación</strong><br /></td>\n<td style=\"width: 76.7049%; background-color: #eccafa; border-style: solid;\"><strong>Competencias clave relacionadas con los descriptores operativos del perfil de salida de la etapa</strong></td>\n</tr>\n<tr>\n<td style=\"width: 23.2951%; border-style: solid; text-align: left;\">\n<p><strong>5.1.</strong> <em>Planificar la redacción de textos escritos y multimodales sencillos, atendiendo  </em><em>a la situación comunicativa, a la persona destinataria, al propósito y al canal; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado.</em></p>\n</td>\n<td style=\"width: 76.7049%; border-style: solid; text-align: left;\"><strong>CCL1: </strong>Se expresa de forma oral, escrita y multimodal con coherencia, corrección y adecuación a diferentes contextos, participando en interacciones comunicativas con actitud cooperativa y respetuosa.<strong><br />CCL3: </strong>Localiza, selecciona y contrasta información procedente de diferentes fuentes, evaluando su fiabilidad y pertinencia, e integrándola de manera crítica y respetando las normas de uso.<strong><br />CCL5: </strong>Utiliza el lenguaje como herramienta para la convivencia democrática, la resolución pacífica de conflictos y el respeto a la diversidad, evitando prejuicios y estereotipos.<br /><strong>STEM1: </strong>Aplica el pensamiento científico para interpretar y resolver problemas de la vida cotidiana, utilizando conceptos, procedimientos y herramientas adecuados, y valorando la importancia del rigor y la precisión.<br /><strong>CD2:</strong> Gestiona y evalúa información digital de forma crítica, organizándola e integrándola en sus propios aprendizajes.<br /><strong>CD3:</strong> Crea contenidos digitales de forma individual o colaborativa, respetando la propiedad intelectual y utilizando herramientas digitales de manera responsable.<br /><strong>CPSAA5: </strong>Participa en actividades grupales de manera activa y responsable, mostrando habilidades sociales, empatía y capacidad para resolver conflictos de forma constructiva.<br /> </td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: right;\"><br />Obra publicada en abierto con <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\">Licencia Creative Commons. <img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"82\" height=\"29\" alt=\"Obra publicada en abierto\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776551287050-ws8cpz7yv</odePageId>
+      <odeBlockId>block-1776554574968-ngqunwrir</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776551287050-ws8cpz7yv</odePageId>
+          <odeBlockId>block-1776554574968-ngqunwrir</odeBlockId>
+          <odeIdeviceId>idevice-1776554574963-bec92ux0h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776554574963-bec92ux0h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776554998274-g13lsd7lx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. METODOLOGÍAS ACTIVAS</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. METODOLOGÍAS ACTIVAS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776554998274-g13lsd7lx</odePageId>
+      <odeBlockId>block-1776555002374-tccoykv3p</odeBlockId>
+      <blockName>3. Metodologías activas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776554998274-g13lsd7lx</odePageId>
+          <odeBlockId>block-1776555002374-tccoykv3p</odeBlockId>
+          <odeIdeviceId>idevice-1776555002368-d9x9dn6dq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo de la situación de aprendizaje vamos a hacer uso del <strong>Aprendizaje Basado en Proyectos</strong>, obteniendo un producto intermedio y otro final.</p>
+<p>Para ello el alumnado se organizará en grupos heterogéneos.</p>
+<table border="1" style="width: 100%; background-color: #ced4d9;">
+<tbody>
+<tr>
+<td style="width: 99.8689%; text-align: right;"><a href="https://creativecommons.org/licenses/by-sa/4.0/" title=""><img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="90" height="32" alt="Obra publicada en abierto" />    Obra publicada en abierto con licencia Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776555002368-d9x9dn6dq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo de la situación de aprendizaje vamos a hacer uso del <strong>Aprendizaje Basado en Proyectos</strong>, obteniendo un producto intermedio y otro final.</p>\n<p>Para ello el alumnado se organizará en grupos heterogéneos.</p>\n<table border=\"1\" style=\"width: 100%; background-color: #ced4d9;\">\n<tbody>\n<tr>\n<td style=\"width: 99.8689%; text-align: right;\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\"><img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"90\" height=\"32\" alt=\"Obra publicada en abierto\" />    Obra publicada en abierto con licencia Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776555160044-egd7q6fi7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. VINCULACIÓN CON LOS PROYECTOS Y PROGRAMAS DEL CENTRO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. VINCULACIÓN CON LOS PROYECTOS Y PROGRAMAS DEL CENTRO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776555160044-egd7q6fi7</odePageId>
+      <odeBlockId>block-1776555164020-zulcfpyqo</odeBlockId>
+      <blockName>4. Vinculación con los proyectos y programas de centro</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776555160044-egd7q6fi7</odePageId>
+          <odeBlockId>block-1776555164020-zulcfpyqo</odeBlockId>
+          <odeIdeviceId>idevice-1776555164014-otmhz0gsn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4>4.1 PLEI.</h4>
+<p>Con el desarrollo de esta situación de aprendizaje el alumnado desarrollará las <strong>destrezas de la lengua que aparecen en el Plan Lector</strong>, especialmente las siguientes:</p>
+<ul>
+<li>Desarrollar las destrezas investigadoras del alumnado.</li>
+<li>Potenciar la expresión oral y escrita.</li>
+<li>Utilizar la lectura para ampliar el vocabulario y fomentar la curiosidad y habilidades de investigación.<br /></li>
+</ul>
+<h4>4.2 Plan Digital de Centro.  </h4>
+<p>En esta SdA se integran actividades que requieren el <strong>uso de las tecnologías de la información y comunicación.</strong> Estas servirán como recurso para obtener información, seleccionarla y utilizarla tanto para la elaboración del producto final como del producto intermedio.</p>
+<h4>4.3 Plan de Atención a la Diversidad.</h4>
+<p>Dado el caso de que el enfoque de la unidad y la elaboración de los productos finales se basan en el Diseño Universal de Aprendizaje, <strong>se garantizará la inclusión de todos los estudiantes mediante</strong>:</p>
+<ul>
+<li><strong>Múltiples formas de representación</strong>: se presentará la información en formato convencional pero también multimodal, para facilitar el acceso a los contenidos de todos los alumnos.</li>
+<li><strong>Múltiples formas de acción y expresión</strong>: se permitirán diversas opciones para demostrar lo investigado y lo aprendido y compartirlo con los compañeros y compañeras. Identificar, analizar, reconocer, asociar, reflexionar, razonar, deducir, inducir, decidir, explicar, crear, etc., serán algunos de los procesos cognitivos puestos en práctica a tal efecto.</li>
+<li><strong>Múltiples formas de implicación</strong>: dada la inclusión de actividades y tareas que requerirán la cooperación y el trabajo en equipo para su realización, la ayuda entre iguales permitirá que el alumnado aprenda de los demás estrategias, destrezas y habilidades que contribuirán al desarrollo de sus capacidades y a la adquisición de variadas competencias.  Además de acuerdo con las características individuales del alumnado, con la normativa vigente y con lo establecido en el proyecto educativo, se organizarán las medidas de carácter general desde criterios de flexibilidad organizativa y atención inclusiva, con el objeto de favorecer la autoestima y expectativas positivas en el alumnado.</li>
+</ul>
+<table border="1" style="width: 100%; background-color: #ced4d9;">
+<tbody>
+<tr>
+<td style="width: 99.8663%; text-align: right;"><a href="https://creativecommons.org/licenses/by-sa/4.0/" title=""><img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="91" height="32" alt="Obra publicada en abierto" />     Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776555164014-otmhz0gsn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4>4.1 PLEI.</h4>\n<p>Con el desarrollo de esta situación de aprendizaje el alumnado desarrollará las <strong>destrezas de la lengua que aparecen en el Plan Lector</strong>, especialmente las siguientes:</p>\n<ul>\n<li>Desarrollar las destrezas investigadoras del alumnado.</li>\n<li>Potenciar la expresión oral y escrita.</li>\n<li>Utilizar la lectura para ampliar el vocabulario y fomentar la curiosidad y habilidades de investigación.<br /></li>\n</ul>\n<h4>4.2 Plan Digital de Centro.  </h4>\n<p>En esta SdA se integran actividades que requieren el <strong>uso de las tecnologías de la información y comunicación.</strong> Estas servirán como recurso para obtener información, seleccionarla y utilizarla tanto para la elaboración del producto final como del producto intermedio.</p>\n<h4>4.3 Plan de Atención a la Diversidad.</h4>\n<p>Dado el caso de que el enfoque de la unidad y la elaboración de los productos finales se basan en el Diseño Universal de Aprendizaje, <strong>se garantizará la inclusión de todos los estudiantes mediante</strong>:</p>\n<ul>\n<li><strong>Múltiples formas de representación</strong>: se presentará la información en formato convencional pero también multimodal, para facilitar el acceso a los contenidos de todos los alumnos.</li>\n<li><strong>Múltiples formas de acción y expresión</strong>: se permitirán diversas opciones para demostrar lo investigado y lo aprendido y compartirlo con los compañeros y compañeras. Identificar, analizar, reconocer, asociar, reflexionar, razonar, deducir, inducir, decidir, explicar, crear, etc., serán algunos de los procesos cognitivos puestos en práctica a tal efecto.</li>\n<li><strong>Múltiples formas de implicación</strong>: dada la inclusión de actividades y tareas que requerirán la cooperación y el trabajo en equipo para su realización, la ayuda entre iguales permitirá que el alumnado aprenda de los demás estrategias, destrezas y habilidades que contribuirán al desarrollo de sus capacidades y a la adquisición de variadas competencias.  Además de acuerdo con las características individuales del alumnado, con la normativa vigente y con lo establecido en el proyecto educativo, se organizarán las medidas de carácter general desde criterios de flexibilidad organizativa y atención inclusiva, con el objeto de favorecer la autoestima y expectativas positivas en el alumnado.</li>\n</ul>\n<table border=\"1\" style=\"width: 100%; background-color: #ced4d9;\">\n<tbody>\n<tr>\n<td style=\"width: 99.8663%; text-align: right;\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\"><img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"91\" height=\"32\" alt=\"Obra publicada en abierto\" />     Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776555659905-1roa6b0ch</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. ACTIVIDADES COMPLEMENTARIAS Y EXTRAESCOLARES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. ACTIVIDADES COMPLEMENTARIAS Y EXTRAESCOLARES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776555659905-1roa6b0ch</odePageId>
+      <odeBlockId>block-1776555662677-a94edmc4z</odeBlockId>
+      <blockName>5. Actividades complementarias y extraescolares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776555659905-1roa6b0ch</odePageId>
+          <odeBlockId>block-1776555662677-a94edmc4z</odeBlockId>
+          <odeIdeviceId>idevice-1776555662671-hhu1y9hdp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4>5.1 Relación con actividades complementarias</h4>
+<p>No existe relación directa con estas actividades, aunque el abordaje de esta situación de aprendizaje puede mejorar cualitativamente las estrategias comunicativas del alumnado, lo que podría influir en mejores resultados en propuestas planteadas desde cualquier materia y que requieran una buena competencia lingüística.</p>
+<h4>5.2 Relación con actividades extraescolares.</h4>
+<p>No existe relación directa con estas actividades.</p>
+<table border="1" style="width: 93.4492%;">
+<tbody>
+<tr>
+<td style="width: 100%; background-color: #ced4d9; text-align: right;"><a href="https://creativecommons.org/licenses/by-sa/4.0/" title=""><img src="{{context_path}}/content/resources/imagen publicar en abierto.png" width="97" height="34" alt="Obra publicada en abierto" />   Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776555662671-hhu1y9hdp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4>5.1 Relación con actividades complementarias</h4>\n<p>No existe relación directa con estas actividades, aunque el abordaje de esta situación de aprendizaje puede mejorar cualitativamente las estrategias comunicativas del alumnado, lo que podría influir en mejores resultados en propuestas planteadas desde cualquier materia y que requieran una buena competencia lingüística.</p>\n<h4>5.2 Relación con actividades extraescolares.</h4>\n<p>No existe relación directa con estas actividades.</p>\n<table border=\"1\" style=\"width: 93.4492%;\">\n<tbody>\n<tr>\n<td style=\"width: 100%; background-color: #ced4d9; text-align: right;\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\"><img src=\"{{context_path}}/content/resources/imagen publicar en abierto.png\" width=\"97\" height=\"34\" alt=\"Obra publicada en abierto\" />   Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776555854292-wl0mhulvh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. ATRIBUCIÓN</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. ATRIBUCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. ATRIBUCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776555854292-wl0mhulvh</odePageId>
+      <odeBlockId>block-1776555856993-hfnr119z9</odeBlockId>
+      <blockName>6. Atribución</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776555854292-wl0mhulvh</odePageId>
+          <odeBlockId>block-1776555856993-hfnr119z9</odeBlockId>
+          <odeIdeviceId>idevice-1776555856988-7qfixn2cv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Descargar el fichero fuente:</p>
+<table border="1" style="width: 100%; border-color: #000000; border-style: solid; height: 165px;">
+<tbody>
+<tr style="height: 33px;">
+<td colspan="2" style="width: 100%; border-style: solid; background-color: #b96ad9; height: 33px;"><strong><em>Información general sobre este recurso educativo</em></strong><br /></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 50.0669%; text-align: center; border-style: solid; background-color: #eccafa; height: 33px;"><strong>TÍTULO</strong></td>
+<td style="width: 49.9331%; text-align: center; border-style: solid; background-color: #eccafa; height: 33px;"><strong><em>Redes de palabras</em></strong><br /></td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 50.0669%; text-align: center; border-style: solid; height: 33px;">DESCRIPCIÓN</td>
+<td style="width: 49.9331%; text-align: center; border-style: solid; height: 33px;">Situación de aprendizaje para 2ºESO</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 50.0669%; text-align: center; border-style: solid; height: 33px;">AUTORÍA</td>
+<td style="width: 49.9331%; text-align: center; border-style: solid; height: 33px;">Marta Rodríguez Díaz</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 50.0669%; text-align: center; border-style: solid; height: 33px;">Licencia</td>
+<td style="width: 49.9331%; text-align: center; border-style: solid; height: 33px;"><a href="https://creativecommons.org/licenses/by-sa/4.0/" title="">Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Este contenido fue creado con <a href="https://exelearning.net/" title="">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776555856988-7qfixn2cv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Descargar el fichero fuente:</p>\n<table border=\"1\" style=\"width: 100%; border-color: #000000; border-style: solid; height: 165px;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td colspan=\"2\" style=\"width: 100%; border-style: solid; background-color: #b96ad9; height: 33px;\"><strong><em>Información general sobre este recurso educativo</em></strong><br /></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 50.0669%; text-align: center; border-style: solid; background-color: #eccafa; height: 33px;\"><strong>TÍTULO</strong></td>\n<td style=\"width: 49.9331%; text-align: center; border-style: solid; background-color: #eccafa; height: 33px;\"><strong><em>Redes de palabras</em></strong><br /></td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 50.0669%; text-align: center; border-style: solid; height: 33px;\">DESCRIPCIÓN</td>\n<td style=\"width: 49.9331%; text-align: center; border-style: solid; height: 33px;\">Situación de aprendizaje para 2ºESO</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 50.0669%; text-align: center; border-style: solid; height: 33px;\">AUTORÍA</td>\n<td style=\"width: 49.9331%; text-align: center; border-style: solid; height: 33px;\">Marta Rodríguez Díaz</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 50.0669%; text-align: center; border-style: solid; height: 33px;\">Licencia</td>\n<td style=\"width: 49.9331%; text-align: center; border-style: solid; height: 33px;\"><a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" title=\"\">Creative Commons BY-SA 4.0</a></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>Este contenido fue creado con <a href=\"https://exelearning.net/\" title=\"\">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776581553691-6c5cjkjwy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. DESCARGA ESTE EXE</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. DESCARGA ESTE EXE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. DESCARGA ESTE EXE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descarga este EXE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776581553691-6c5cjkjwy</odePageId>
+      <odeBlockId>block-1776581584418-gi8wodz01</odeBlockId>
+      <blockName>Descargar este EXE</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776581553691-6c5cjkjwy</odePageId>
+          <odeBlockId>block-1776581584418-gi8wodz01</odeBlockId>
+          <odeIdeviceId>idevice-1776581584416-gmwswunox</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776581584416-gmwswunox","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776581553691-6c5cjkjwy</odePageId>
+      <odeBlockId>block-1776581787750-osz6qnplh</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776581553691-6c5cjkjwy</odePageId>
+          <odeBlockId>block-1776581787750-osz6qnplh</odeBlockId>
+          <odeIdeviceId>idevice-1776581787745-y92199plp</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">CONCRECIÓN CURRICULAR DE LA SITUACIÓN DE APRENDIZAJE</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Marta Rodríguez Díaz</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
